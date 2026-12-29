@@ -1,0 +1,19 @@
+license="MIT"
+
+[[mods]]
+modId="elytramace"
+version="1.0.0"
+displayName="Elytra Mace Fusion"
+description="Fuses an Elytra and a Mace into one flying smash weapon."
+
+[[dependencies.elytramace]]
+modId="neoforge"
+type="required"
+versionRange="[21.11,21.12)"
+side="BOTH"
+
+[[dependencies.elytramace]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11]"
+side="BOTH"
